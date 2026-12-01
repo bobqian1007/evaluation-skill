@@ -10,7 +10,7 @@ description: Benchmark an OpenSpec agent or algorithm change. Replay captured pr
 - `check --change <id>` resolves the change through [Verification](../verification-skill/SKILL.md) and uses its read-only readiness checks for Evaluation. Report dataset, runner, target, and baseline and candidate readiness, approval status when applicable, and blockers, then finish.
 - `run --change <id>` is the default for an evaluation request. Use the change and scope passed by Verification, or use its change resolution and initialization when invoked directly. Continue through the applicable stages below without separate invocations. Before executing, apply Verification's current readiness and approval checks even on a direct call. If execution is outside scope or blocked, preserve the completed preparation and report the pending work or blocker.
 
-Write run artifacts under the selected change's `evaluation/` directory. Use the owning control worktree's `knowledge/technology/verification.md` for dataset locations, access, and runner guidance.
+Write run artifacts under the selected change's `evaluation/` directory. Use [Verification's material lookup](../verification-skill/SKILL.md#find-verification-materials) for approved traffic, supplemental datasets, the test target, runners, and metrics.
 
 ## Plan the benchmark
 
